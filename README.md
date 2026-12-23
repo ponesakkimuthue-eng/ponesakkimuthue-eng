@@ -17,10 +17,9 @@ I'm an Information Technology student passionate about software development, pro
 - **Web Technologies:** HTML5, CSS3, JavaScript
 - **Tools:** Git, GitHub, VS Code
 
-### 🛠️ Languages & Technologies
-<img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/java-coffee-cup-logo.png" alt="java-coffee-cup-logo"/>
 ## 🏆 LeetCode Statistics
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Ponesakkimuthu?theme=dark&font=Marcellus&ext=heatmap)
+
 ### 🚀 Projects
 
 **1. MySQL Practice Repository**
