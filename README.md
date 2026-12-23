@@ -1,16 +1,46 @@
-## Hi there 👋
+# Hi, I'm Ponesakkimuthu E 👋
 
-<!--
-**ponesakkimuthue-eng/ponesakkimuthue-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Aspiring Software Developer | Information Technology Student
 
-Here are some ideas to get you started:
+I'm an Information Technology student passionate about software development, problem-solving, and learning new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🔭 Interested in Java Development and Web Development
+- 🌱 Currently improving my Java and SQL skills
+- 💻 Practicing Data Structures and Algorithms on LeetCode
+- 🚀 Interested in building real-world software applications
+- 📫 Connect with me through LinkedIn
+
+### 🛠️ Technical Skills
+
+- **Programming:** Java, Python, C
+- **Database:** MySQL, SQL
+- **Web Technologies:** HTML5, CSS3, JavaScript
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Projects
+
+**1. MySQL Practice Repository**
+- SQL queries and database operations.
+- DDL, DML, aggregate functions, joins and grouping.
+
+**2. Personal Portfolio Website**
+- Developed using HTML, CSS and JavaScript.
+- Showcases my skills, projects and contact details.
+
+**3. ELECVISION – Smart Electricity Monitoring**
+- Team project using IoT and Machine Learning.
+- Focused on electricity usage monitoring and billing prediction.
+
+### 💻 Coding Profiles
+
+- LeetCode: https://leetcode.com/u/Ponesakkimuthu/
+- GitHub: https://github.com/ponesakkimuthue-eng
+
+### 🤝 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/ponesakkimuthu-e-b87ab427b/
+- Email: ponesakkimuthue@gmail.com
+
+---
+
+⭐ Thanks for visiting my profile!
