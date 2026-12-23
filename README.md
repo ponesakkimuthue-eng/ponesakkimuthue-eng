@@ -18,13 +18,7 @@ I'm an Information Technology student passionate about software development, pro
 - **Tools:** Git, GitHub, VS Code
 
 ### 🛠️ Languages & Technologies
-
-
-<p align="left">
-  <img width="50" height="50" src="https://img.icons8.com/ios-filled/50/java-coffee-cup-logo--v1.png" alt="Java" style="filter: brightness(0) invert(1);"/>
-  <img width="50" height="50" src="https://img.icons8.com/ios/50/sql.png" alt="SQL" style="filter: brightness(0) invert(1);"/>
-</p>
-
+<img width="30" height="30" src="https://img.icons8.com/ios-glyphs/30/java-coffee-cup-logo.png" alt="java-coffee-cup-logo"/>
 ## 🏆 LeetCode Statistics
 ![LeetCode Stats](https://leetcard.jacoblin.cool/Ponesakkimuthu?theme=dark&font=Marcellus&ext=heatmap)
 ### 🚀 Projects
