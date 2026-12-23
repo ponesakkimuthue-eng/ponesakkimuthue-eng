@@ -19,30 +19,10 @@ I'm an Information Technology student passionate about software development, pro
 
 ### 🛠️ Languages & Technologies
 
-<p align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="50" height="50" alt="Java"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50" alt="MySQL"/>
-</p>
-
-
-## 🏆 LeetCode Profile & Statistics
-
-<p align="center">
-  <a href="https://leetcode.com/u/Ponesakkimuthu/">
-    <img src="https://img.shields.io/badge/LeetCode-View_Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-</p>
-
-<p align="center">
-  <img src="https://leetcard.jacoblin.cool/Ponesakkimuthu?theme=dark&font=Baloo&ext=activity" alt="LeetCode Stats"/>
-</p>
-
-### 📈 Submission Activity
-
-<p align="center">
-  <img src="https://leetcode-stats-six.vercel.app/Ponesakkimuthu/graph?theme=dark&width=836" width="100%" alt="LeetCode Graph"/>
-</p>
-
+<img width="50" height="50" src="https://img.icons8.com/ios-filled/50/java-coffee-cup-logo--v1.png" alt="java-coffee-cup-logo--v1"/>
+<img width="50" height="50" src="https://img.icons8.com/ios/50/sql.png" alt="sql"/>
+## 🏆 LeetCode Statistics
+![LeetCode Stats](https://leetcard.jacoblin.cool/Ponesakkimuthu?theme=dark&font=Marcellus&ext=heatmap)
 ### 🚀 Projects
 
 **1. MySQL Practice Repository**
